@@ -1,7 +1,5 @@
 # Ever-After-Relational-Database-Design
 
-# Ever After – Wedding Planning Database
-
 ## Project Overview
 Ever After is a relational database project designed to help wedding planners organize and manage essential wedding information, including clients, vendors, venues, budgets, wedding themes, and service bookings.
 
